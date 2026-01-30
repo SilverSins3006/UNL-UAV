@@ -11,6 +11,7 @@ Here's the basic idea:
 1.  You create a personal copy of our project on GitHub (called a **fork**).
 2.  You download that copy to your computer (called **cloning**).
 3.  You create a new **branch** for your changes. Think of a branch as a separate workspace where you can make edits without affecting the main codebase.
+
 4.  You make your changes, and when you're done, you "push" them up to your fork on GitHub.
 5.  You open a **Pull Request (PR)**, which is a formal way of asking us to review your changes and "pull" them into the main project.
 

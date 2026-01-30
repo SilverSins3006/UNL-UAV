@@ -94,7 +94,9 @@ def main(args=None):
     node.run_mission()
     
     rclpy.spin(node)
+    
     rclpy.shutdown()
+
 
 
 if __name__ == "__main__":
